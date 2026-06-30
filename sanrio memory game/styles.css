@@ -1,0 +1,68 @@
+body {
+  text-align: center;
+  background-color: #242424;
+}
+
+footer {
+  margin-left: 80%;
+  margin-top: 4%;
+}
+
+#level-title {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 2rem;
+  margin:  5%;
+  color: #ffffffc7;
+}
+
+#footer-title {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 1rem;
+  color: #ffffffc7;
+}
+
+.container {
+  display: block;
+  width: 50%;
+  margin: auto;
+
+}
+
+.btn {
+  margin: 25px;
+  display: inline-block;
+  height: 200px;
+  width: 200px;
+  border: 5px solid black;
+  border-radius: 20%;
+}
+
+.game-over {
+  background-color: rgb(110, 57, 57);
+  opacity: 0.8;
+}
+
+.red {
+  background-image: url("assets/cinna.jpg");
+  background-size: cover;
+}
+
+.green {
+  background-image: url("assets/kitty.jpg");
+  background-size: cover;
+}
+
+.blue {
+  background-image: url("assets/romi.jpg");
+  background-size: cover;
+}
+
+.yellow {
+  background-image: url("assets/melo.jpg");
+  background-size: cover;
+}
+
+.pressed {
+  box-shadow: 0 0 20px rgb(255, 194, 229);
+  background-color: grey;
+}
